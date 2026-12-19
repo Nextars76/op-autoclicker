@@ -26,16 +26,6 @@ Press the hotkey again to stop.
 
 To change the hotkey, click Change and press the new key (Esc cancels).
 
-Build from source
-
-You need Rust and the Visual Studio Build Tools (Windows SDK).
-
-git clone https://github.com/YOUR_USERNAME/op-autoclicker.git
-cd op-autoclicker
-cargo build --release
-
-The executable is created in target/release/.
-
 Disclaimer
 
 This tool is meant for legitimate uses (testing, accessibility, single-player games, idle games...). Many online games forbid autoclickers and may ban you for using one. You use it at your own risk.
